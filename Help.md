@@ -1,2 +1,2 @@
 ### Quick Start
-![GIF of developer using the bot](https://github.com/borisliao/mbox/blob/master/images/sampleUsage.gif)
+![Basic Usage Gif](https://github.com/borisliao/mbox/blob/master/images/sampleUsage.gif)
