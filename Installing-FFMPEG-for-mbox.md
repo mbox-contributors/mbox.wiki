@@ -31,14 +31,6 @@ The bot on startup should be able to find the folder. The bot folder should look
 The bot on startup should be able to find the folder. The bot folder should look something like this (however the name of the folder should be different):
 ![Finished Installation Image](https://github.com/borisliao/mbox/blob/master/images/ffmpeg_installed_root_folder.png)
 
-## Linux/Unix
-1. Download a static build of FFMPEG from [official FFMPEG site](https://ffmpeg.org/download.html)
-    * Download link from mirror [johnvansickle.com](https://johnvansickle.com/ffmpeg/). Choose the correct architecture for your system.
-2. Extract the tar.xz archive.
-3. Move the extracted folder (should be named something like ffmpeg-git-xxxxxxxx-xxxxx-static) to the root of the bot.
-The bot on startup should be able to find the folder. The bot folder should look something like this (however the name of the folder should be different):
-![Finished Installation Image](https://github.com/borisliao/mbox/blob/master/images/ffmpeg_installed_root_folder.png)
-
 ## Mac
 1. Download a static build of FFMPEG from [official FFMPEG site](https://ffmpeg.org/download.html)
     * Direct download link from mirror [evermeet.cx](https://evermeet.cx/ffmpeg/get/zip).
