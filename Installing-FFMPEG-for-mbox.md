@@ -1,6 +1,13 @@
 There are two main ways to install FFMPEG for the bot.
-1. **[Linux/Unix]** [Install FFMPEG globally for the computer from a repository.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#install-ffmpeg-globally-for-the-computer)
-2. **[Windows/Mac/Linux/Unix]** [Download and put the folder of executable binaries in the bot folder.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#download-and-provide-the-path-the-executable-binaries-in-the-bots-config)
+1. [Install FFMPEG globally for the computer from a repository.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#install-ffmpeg-globally-for-the-computer)
+    - [Linux/Unix](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#linuxunix)
+
+2. [Download and put the folder of executable binaries in the bot folder.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#download-and-provide-the-path-the-executable-binaries-in-the-bots-config)
+    - [Windows](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#windows)
+    - [Linux/Unix](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#linuxunix-1)
+    - [Max](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#mac)
+
+> _You might have noticed in the config.ini that there is a variable ffmpeg_path. If you already have ffmpeg installed on your computer in a place that is not defined in the PATH variable, you may change that variable to include the path to your ffmpeg. Otherwise if left blank, the program try to find ffmpeg installed on the computer and in PATH._
 
 # Install FFMPEG globally for the computer
 
