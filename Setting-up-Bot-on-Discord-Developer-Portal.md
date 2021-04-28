@@ -5,7 +5,7 @@ You need a Token in order for the bot to log in.
 3. Enter Bot's name. *Recommended name: Music Box*
 4. Click on Bot tab.
 5. Scroll down to Privileged Gateway Intents and turn on both PRESENCE INTENT and SERVER MEMBERS INTENT.
-[(image)](https://raw.githubusercontent.com/borisliao/master/images/install4.png)
+[(image)](https://raw.githubusercontent.com/borisliao/mbox/master/images/install4.png)
 6. Scroll back up to Build-A-Bot and copy token.
 [(image)](https://raw.githubusercontent.com/borisliao/mbox/master/images/install2.png)
 7. Navigate to sample_config.ini and change variable TOKEN to the copied value.
