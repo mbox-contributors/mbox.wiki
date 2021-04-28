@@ -1,6 +1,6 @@
 There are two main ways to install FFMPEG for the bot.
-1. **[Linux/Unix]** Install FFMPEG globally for the computer from a repository.
-2. **[Windows/Mac/Linux/Unix]** Download and put the folder of executable binaries in the bot folder.
+1. **[Linux/Unix]** [Install FFMPEG globally for the computer from a repository.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#install-ffmpeg-globally-for-the-computer)
+2. **[Windows/Mac/Linux/Unix]** [Download and put the folder of executable binaries in the bot folder.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#download-and-provide-the-path-the-executable-binaries-in-the-bots-config)
 
 # Install FFMPEG globally for the computer
 
