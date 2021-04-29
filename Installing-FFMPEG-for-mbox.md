@@ -45,10 +45,10 @@ The bot on startup should be able to find the folder. The bot folder should look
 
 ## Linux/Unix
 1. Download a static build of FFMPEG from [official FFMPEG site](https://ffmpeg.org/download.html)
-    * Download link from mirror [johnvansickle.com](https://johnvansickle.com/ffmpeg/). Choose the correct architecture for your system.
+    * Download link from mirror [johnvansickle.com](https://johnvansickle.com/ffmpeg/). Choose the correct architecture for your system. Type `uname -m` on your terminal to get your architecture.
 2. Extract the tar.xz archive.
 3. Move the extracted folder (should be named something like ffmpeg-git-xxxxxxxx-xxxxx-static) to the root of the bot.
-The bot on startup should be able to find the folder. The bot folder should look something like this (please note that the folder :
+The bot on startup should be able to find the folder. The bot folder should look something like this:
 
 
 ![Finished Installation Image](https://github.com/borisliao/mbox/blob/master/images/raspberry_pi_ffmpeg.png)
