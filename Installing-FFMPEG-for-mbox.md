@@ -23,7 +23,7 @@ Simply install FFMPEG by using your package manager. Instructions for popular di
 
 ## Mac
 
-The easiest way for you to install ffmpeg is to use the [homebrew](https://brew.sh/) package manager.
+The easiest way for you to install ffmpeg is to use the [homebrew](https://brew.sh/) package manager. Make sure you have homebrew installed before continuing.
 
 Simply install FFMPEG by using your package manager. You do not need any special version of FFMPEG.
 ### homebrew Package Manager
