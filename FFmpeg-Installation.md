@@ -1,5 +1,5 @@
-There are two main ways to install FFMPEG for the bot.
-1. [Install FFMPEG globally for the computer from a repository.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#install-ffmpeg-globally-for-the-computer)
+There are two main ways to install FFmpeg for the bot.
+1. [Install FFmpeg globally for the computer from a repository.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#install-ffmpeg-globally-for-the-computer)
     - [Linux/Unix](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#linuxunix)
     - [Mac](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#mac)
 
@@ -23,10 +23,10 @@ Simply install FFMPEG by using your package manager. Instructions for popular di
 
 ## Mac
 
-The easiest way for you to install ffmpeg is to use the [homebrew](https://brew.sh/) package manager. Make sure you have homebrew installed before continuing.
+The easiest way for you to install FFmpeg is to use the [homebrew](https://brew.sh/) package manager. Make sure you have homebrew installed before continuing.
 
 Simply install FFMPEG by using your package manager. You do not need any special version of FFMPEG.
-### homebrew Package Manager
+### Homebrew Package Manager
 1. Open the terminal.
 2. Update packages `brew update`
 3. Type in your terminal `brew install ffmpeg`
@@ -44,7 +44,7 @@ The bot on startup should be able to find the folder. The bot folder should look
 ![Finished Installation Image](https://github.com/borisliao/mbox/blob/master/images/ffmpeg_installed_root_folder.png)
 
 ## Linux/Unix
-1. Download a static build of FFMPEG from [official FFMPEG site](https://ffmpeg.org/download.html)
+1. Download a static build of FFmpeg from [official FFMPEG site](https://ffmpeg.org/download.html)
     * Download link from mirror [johnvansickle.com](https://johnvansickle.com/ffmpeg/). Choose the correct architecture for your system. Type `uname -m` on your terminal to get your architecture.
 2. Extract the tar.xz archive.
 3. Move the extracted folder (should be named something like ffmpeg-git-xxxxxxxx-xxxxx-static) to the root of the bot.
@@ -54,7 +54,7 @@ The bot on startup should be able to find the folder. The bot folder should look
 ![Finished Installation Image](https://github.com/borisliao/mbox/blob/master/images/raspberry_pi_ffmpeg.png)
 
 ## Mac
-1. Download a static build of FFMPEG from [official FFMPEG site](https://ffmpeg.org/download.html)
+1. Download a static build of FFMPEG from [official FFmpeg site](https://ffmpeg.org/download.html)
     * Direct download link from mirror [evermeet.cx](https://evermeet.cx/ffmpeg/get/zip).
 2. Extract the zip archive.
 3. Move the extracted ffmpeg binary (should be named ffmpeg) to the root of the bot.
