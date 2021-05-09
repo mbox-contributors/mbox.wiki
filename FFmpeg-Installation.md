@@ -1,12 +1,12 @@
 There are two main ways to install FFmpeg for the bot.
-1. [Install FFmpeg globally for the computer from a repository.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#install-ffmpeg-globally-for-the-computer)
-    - [Linux/Unix](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#linuxunix)
-    - [Mac](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#mac)
+1. [Install FFmpeg globally for the computer from a repository.](https://github.com/borisliao/mbox/wiki/FFmpeg-Installation#install-ffmpeg-globally-for-the-computer)
+    - [Linux/Unix](https://github.com/borisliao/mbox/wiki/FFmpeg-Installation#linuxunix)
+    - [Mac](https://github.com/borisliao/mbox/wiki/FFmpeg-Installation#mac)
 
-2. [Download and put the folder of executable binaries in the bot folder.](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#download-and-provide-the-path-the-executable-binaries-in-the-bots-config)
-    - [Windows](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#windows)
-    - [Linux/Unix](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#linuxunix-1)
-    - [Mac](https://github.com/borisliao/mbox/wiki/Installing-FFMPEG-for-mbox#mac)
+2. [Download and put the folder of executable binaries in the bot folder.](https://github.com/borisliao/mbox/wiki/FFmpeg-Installation#download-and-provide-the-path-the-executable-binaries-in-the-bots-config)
+    - [Windows](https://github.com/borisliao/mbox/wiki/FFmpeg-Installation#windows)
+    - [Linux/Unix](https://github.com/borisliao/mbox/wiki/FFmpeg-Installation#linuxunix-1)
+    - [Mac](https://github.com/borisliao/mbox/wiki/FFmpeg-Installation#mac-1)
 
 > _You might have noticed in the config.ini that there is a variable ffmpeg_path. If you already have ffmpeg installed on your computer in a place that is not defined in the PATH variable, you may change that variable to include the path to your ffmpeg. Otherwise if left blank, the program try to find ffmpeg installed on the computer and in PATH._
 
