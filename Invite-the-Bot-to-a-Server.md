@@ -1,5 +1,5 @@
 At this state, you should have already made a bot in the [Discord Developer Portal](https://discord.com/developers/applications).
-If not, check out this [tutorial](https://github.com/borisliao/mbox/wiki/Setting-up-a-Bot-Account-on-the-Discord-Developer-Portal)
+If not, check out this [tutorial](https://github.com/mbox-contributors/mbox/wiki/Setting-up-Bot-on-Discord-Developer-Portal)
 
 1. Click on OAuth2 tab.
 2. Under Scopes, check off ``bot`` checkbox.
